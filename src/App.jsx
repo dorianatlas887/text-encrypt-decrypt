@@ -4,7 +4,7 @@ import { Encryptor } from "./components/Encryptor";
 function App() {
   return (
     <div className="app">
-      <main role="main" class="container">
+      <main role="main" className="container">
         <Encryptor />
       </main>
     </div>
